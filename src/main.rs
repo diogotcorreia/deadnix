@@ -174,7 +174,7 @@ fn main() {
                         // not hidden, or
                         is_visible(entry) ||
                             // was passed explicitly
-                            entry.file_name().to_str() == Some(path)
+                            entry.depth() == 0
                     })
                     .map(Result::unwrap)
                     .filter(|entry| {
